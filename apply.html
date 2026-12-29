@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width intial-scale=1.0">
+        <meta name="author" content="HireHub">
+        <title> HireHub-Apply</title>
+        <link rel="icon" type="image/png" href="hirehub.png">
+    </head>
+    <body>
+        <main>
+            <fieldset>
+                <legend>Job Application Form</legend>
+            <fieldset>
+                <legend>Application Information</legend>
+                <ul>
+                    <li>Position:Junior Frontend Developer</li>
+                    <li>Company:TechNova Solutions</li>
+                    <li>Location:Hyderabad</li>
+                </ul>
+            </fieldset>
+            <fieldset>
+                <legend>Personal Information</legend>
+                   <label for="name">Full Name</label>
+                        <input type="text" name="name" placeholder="Enter your name" id="name" required>
+                        <br>
+                        <label for="email">Email</label>
+                        <input type="email" name="email" placeholder="Enter your email" id="email" required>
+                        <br>
+                        <label for="phone-number">Phone Number</label>
+                        <input type="tel" name="phone-number" id="phone-number" placeholder="Enter Your Mobile Number" required>
+                        <br>
+                        <label for="date-of-birth">Date of Birth</label>
+                        <input type="date"name="date-of-birth" id="date-of-birth">
+                        <br>
+                         <input type="radio" name="gender" value="male" id="male">
+                        <label for="male">Male</label>
+                        <input type="radio" name="gender" value="female" id="female">
+                        <label for="female">Female</label>
+                         <input type="radio" name="gender" value="transgender" id="transgender">
+                        <label for="transgender">Transgender</label>
+                         <input type="radio" name="gender" value="prefer-not-to-say" id="prefer-not-to-say">
+                        <label for="prefer-not-to-say">Prefer Not To Say</label>
+            </fieldset>
+            <fieldset>
+                <legend>Educational Information</legend>
+<label for="highest-qualification">Highest Qualification:</label>
+<select id="highest-qualification">
+    <option value="select">Select</option>
+    <option value="diploma">Diploma</option>
+    <option value="bachelor's-degree">Bachelor's Degree</option>
+    <option value="master's-degree">Master's Degree</option>
+    <option value="phd">PhD</option>
+    <option value="others">Others</option>
+</select>
+<br>
+<label for="college-name">College Name:</label>
+<input type="text" placeholder="Enter your college name" name="college-name">
+<br>
+<label for="graduation-year">Graduation Year:</label>
+<input type="number" min="1995" max="2030" id="graduation-year">
+<br>
+<label for="cgpa">CGPA</label>
+<input type="number" required name="cgpa" id="cgpa">
+                            </fieldset>
+                   <fieldset>
+                    <legend>Technical Skills</legend>
+                         <input type="checkbox" name="skills" id="html" value="html">
+                                <label for="html">HTML</label>
+                                <input type="checkbox" name="skills" id="css" value="css">
+                                <label for="css">CSS</label>
+                                <input type="checkbox" name="skills" id="javascript" value="javascript">
+                                <label for="javacript">Javascript</label>
+                                <input type="checkbox" name="skills" id="react" value="react">
+                                <label for="react">ReactJS</label>
+                                <input type="checkbox" name="skills" id="node.js" value="node.js">
+                                <label for="node.js">Node.js</label>
+                                <input type="checkbox" name="skills" id="python" value="python">
+                                <label for="python">Python</label>
+                                <input type="checkbox" name="skills" id="sql" value="sql">
+                                <label for="sql">SQL</label>
+                                <input type="checkbox" name="skills" id="git&github" value="git&github">
+                                <label for="git&github">Git and Github</label>
+                   </fieldset>     
+                   <fieldset>
+                    <legend>Work Expierence</legend>
+                    <label for="experience-level">Expirence Level</label>
+                    <select id="expirence-level">
+                        <option value="choose">Choose</option>
+                        <option value="fresher">Fresher</option>
+                        <option value="internship">Internship</option>
+                        <option value="entry-level">Entry-Level</option>
+                        <option value="mid-level">Mid-Level</option>
+                        <option value="senior-level">Senior-Level</option>
+                        <option value="lead/manager">Lead/Manager</option>
+                    </select>
+                    <label for="previous-company">Previous Company</label>
+                    <input type="text" id="previous-company" name="previous-company" value="">
+                    <label for="previous-job-title">Previous Role</label>
+                    <input type="text" id="previous-job-title" name="previous-job-title" value="">
+                    <label for="years-of-experience">Years of Experience</label>
+                    <select id="years-of-experience">
+                        <option value="choose">Choose</option>
+                        <option value="0">0</option>
+                        <option value="less than 1 year">Less than 1 year</option>
+                        <option value="1-2">1-2</option>
+                        <option value="2-3">2-3</option>
+                        <option value="3-5">3-5</option>
+                        <option value="5-8">5-8</option>
+                        <option value="8-10">8-10</option>
+                        <option value="10+years">10+years</option>
+                    </select>
+                    <label for="employment-type">Employment-Type</label>
+                    <select id="employment-type">
+                        <option value="choose">Choose</option>
+                        <option value="full-time">Full-time</option>
+                        <option value="part-time">Part-time</option>
+                        <option value="internship">Internship</option>
+                        <option value="contract">Contract</option>
+                        <option value="freelance">Freelance</option>
+                        <option value="temporary">Temporary</option>
+                    </select>
+                   </fieldset>  
+                   <fieldset>
+                    <legend>Resume Upload</legend>
+                    <label for="upload-resume">Upload Resume</label>
+                    <input type="file" id="upload-resume" accept=".doc,.pdf,.docx" required>
+                    <p>Upload your latest resume in PDF or Word format.
+                        Maximum file size:5MB.
+                    </p>
+                    <small>Accepted formats:PDF,DOC,DOCX</small>
+                   </fieldset>  
+                   <fieldset>
+                    <legend>Additional Information</legend>
+                    <label for="why-should-we-hire-you">Why should we hire you?</label>
+                    <br>
+                    <textarea  id="why-should-we-hire-you">
+                    </textarea>
+                    <br>
+                       <label for="linkedin-url">Linkedin Profile</label>
+                     <input type="url" name="linkedin-url" id="linkedin-url">   
+                     <label for="github-url">Github Profie</label>
+                     <input type="url" name="github-url" id="github-url">
+                     <label for="portfolio-url">Portfolio URL</label>
+                     <input type="url" id="portfolio-url" name="portfolio-url">
+                       <label for="availability">When can you join?</label>
+
+    <select id="availability" name="availability" required>
+        <option value="">Select availability</option>
+        <option value="immediately">Immediately</option>
+        <option value="within-15-days">Within 15 days</option>
+        <option value="within-30-days">Within 30 days</option>
+        <option value="within-60-days">Within 60 days</option>
+        <option value="within-90-days">Within 90 days</option>
+        <option value="serving-notice-period">Serving Notice Period</option>
+        <option value="negotiable">Negotiable</option>
+    </select>
+        <input type="checkbox" id="Accepting Terms and Conditions" name="Accepting Terms and Conditions">
+    <label for="Accepting Terms and Conditions">I confirm that the information provided above is accurate and complete."</label>
+                   </fieldset>
+                   <button type="submit">Sumbit Application</button>
+                   <button type="reset">Clear Form</button>
+                   </fieldset>
+
+        </main>
+
+    </body>
+</html>
